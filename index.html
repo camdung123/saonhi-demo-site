@@ -157,35 +157,37 @@
       <p class="eyebrow">BƯỚC 2 · XÁC THỰC BÌNH CHỌN </p>
 
       <h1 class="display">
-        Nhập mã xác thực 6 số để tiếp tục bình chọn
+        Gửi ý kiến bình chọn của bạn 
       </h1>
 
       <p class="lede">
-        
-      </p>
+  Vui lòng nhập ý kiến bình chọn của bạn.
+  Nội dung sẽ được lưu để phục vụ tổng hợp phản hồi.
+</p>
     </div>
 
     <div class="panel__action">
       <form id="demo-code-form">
-        <label for="demo-code">Nhập mã demo bình chọn gồm 6 chữ số để hoàn tất  </label>
+        
+        
+<label for="demo-code">Ý kiến bình chọn của bạn</label>
 
-        <input
-          id="demo-code"
-          type="text"
-          inputmode="numeric"
-          maxlength="6"
-          pattern="[0-9]{6}"
-          placeholder=""
-          autocomplete="off"
-          required
-        />
+<textarea
+  id="demo-code"
+  name="feedback"
+  rows="5"
+  placeholder="Nhập ý kiến hoặc nội dung bình chọn của bạn..."
+  autocomplete="off"
+  required
+></textarea>
 
         <p class="card__note">
           
         </p>
 
         <p id="demo-code-error" hidden>
-          Mã demo chưa chính xác.
+          Vui lòng nhập nội dung phản hồi
+          .
         </p>
 
         <button type="submit" class="button">
@@ -268,6 +270,21 @@
     </section>
   </main>
 
+  <section class="feedback-section">
+  <h2>Gửi ý kiến bình chọn</h2>
+  <form id="feedback-form">
+    <label for="feedback-text">Ý kiến của bạn</label>
+    <textarea
+      id="feedback-text"
+      name="feedback_text"
+      rows="5"
+      placeholder="Nhập ý kiến hoặc nội dung bình chọn của bạn..."
+      required
+    ></textarea>
+    <button type="submit">Gửi ý kiến</button>
+  </form>
+  <p id="feedback-status" role="status"></p>
+</section>
   <footer class="site-footer">
     <p>© 2026 SaoNhí · Chiến dịch bình chọn giả định dành cho mục đích minh họa.</p>
   </footer>

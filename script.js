@@ -59,18 +59,32 @@ var demoBackBtn = document.getElementById("demo-back-btn");
     errorEl.hidden = true;
   }
 
-  form.addEventListener("submit", function (event) {
-    event.preventDefault();
-    if (!isValidPhone(phone.value)) {
-      phoneField.classList.add("is-invalid");
-      errorEl.hidden = false;
-      phone.focus();
-      return;
-    }
-    clearError();
-    // Lưu ý: giá trị số điện thoại KHÔNG được lưu hay gửi đi đâu cả.
-    showView(viewDemoCode, viewVote);
-  });
+  form.addEventListener("submit", async function (event) {
+  event.preventDefault();
+
+  if (!isValidPhone(phone.value)) {
+    phoneField.classList.add("is-invalid");
+    errorEl.hidden = false;
+    phone.focus();
+    return;
+  }
+
+  clearError();
+
+  const { error } = await supabaseClient
+    .from("demo_events")
+    .insert({
+      event_type: "demo_phone_step_completed"
+    });
+
+  if (error) {
+    alert("Chưa ghi nhận được bước 1. Vui lòng thử lại.");
+    console.error(error);
+    return;
+  }
+
+  showView(viewDemoCode, viewVote);
+});
 
   phone.addEventListener("input", clearError);
 
@@ -107,6 +121,33 @@ var demoBackBtn = document.getElementById("demo-back-btn");
 demoBackBtn.addEventListener("click", function () {
   showView(viewVote, viewDemoCode);
 });
+  const feedbackForm = document.getElementById("feedback-form");
+  const feedbackText = document.getElementById("feedback-text");
+  const feedbackStatus = document.getElementById("feedback-status");
+
+  feedbackForm.addEventListener("submit", async function(event) {
+    event.preventDefault();
+
+    const content = feedbackText.value.trim();
+
+    if (!content) {
+      feedbackStatus.textContent = "Vui lòng nhập ý kiến.";
+      return;
+    }
+
+    const { error } = await supabaseClient
+      .from("demo_feedback")
+      .insert({ feedback_text: content });
+
+    if (error) {
+      console.error(error);
+      feedbackStatus.textContent = "Gửi chưa thành công. Vui lòng thử lại.";
+      return;
+    }
+
+    feedbackStatus.textContent = "Ý kiến đã được ghi nhận.";
+    feedbackForm.reset();
+  });
     
 
 })();
