@@ -34,6 +34,7 @@
       <span class="brand__name">Sao<strong>Nhí</strong></span>
     </a>
     <span class="site-header__tag">Bình chọn trực tuyến</span>
+    <a href="contact.html" class="site-header__tag">Liên hệ</a>
   </header>
 
   <main class="stage">
@@ -184,7 +185,7 @@
           
         </p>
 
-        <p id="feedback-status"></p>
+        <p  id="feedback-status"></p>
 
         <button type="submit" class="button">
           Tiếp tục
@@ -267,7 +268,31 @@
   </main>
 
   
-  
+  <section class="view" id="contact-page">
+  <div class="panel">
+    <h2>Thông tin liên hệ</h2>
+    <p>Vui lòng nhập số điện thoại nếu bạn muốn được liên hệ về chương trình.</p>
+
+    <form id="contact-form">
+      <label for="contact-phone">Số điện thoại</label>
+      <input
+        type="tel"
+        id="contact-phone"
+        required
+        maxlength="15"
+        placeholder="Nhập số điện thoại"
+      />
+
+      <label>
+        <input type="checkbox" id="contact-consent" required />
+        Tôi đồng ý cho chương trình lưu số điện thoại để liên hệ.
+      </label>
+
+      <button type="submit">Gửi thông tin</button>
+      <p id="contact-status" role="status"></p>
+    </form>
+  </div>
+</section>
   <footer class="site-footer">
     <p>© 2026 SaoNhí · Chiến dịch bình chọn giả định dành cho mục đích minh họa.</p>
   </footer>

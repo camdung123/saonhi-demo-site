@@ -124,5 +124,48 @@ var demoBackBtn = document.getElementById("demo-back-btn");
   });
     
 
+  // Biểu mẫu liên hệ riêng
+  const contactForm = document.getElementById("contact-form");
+
+  if (contactForm) {
+    const contactPhone = contactForm.querySelector(
+      'input:not([type="checkbox"])'
+    );
+    const contactConsent = document.getElementById("contact-consent");
+    const contactStatus = document.getElementById("contact-status");
+
+    contactForm.addEventListener("submit", async function (event) {
+      event.preventDefault();
+
+      const phoneNumber = contactPhone.value.trim();
+
+      if (!/^[0-9+\s()-]{9,15}$/.test(phoneNumber)) {
+        contactStatus.textContent = "Vui lòng nhập số điện thoại hợp lệ.";
+        return;
+      }
+
+      if (!contactConsent.checked) {
+        contactStatus.textContent = "Vui lòng xác nhận đồng ý.";
+        return;
+      }
+
+      const { error } = await supabaseClient
+        .from("demo_contacts")
+        .insert({
+          phone_number: phoneNumber,
+          phone_consent: true,
+          consented_at: new Date().toISOString()
+        });
+
+      if (error) {
+        console.error(error);
+        contactStatus.textContent = "Gửi chưa thành công. Vui lòng thử lại.";
+        return;
+      }
+
+      contactStatus.textContent = "Thông tin liên hệ đã được lưu.";
+      contactForm.reset();
+    });
+  }
 })();
 
