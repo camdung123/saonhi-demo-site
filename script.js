@@ -93,34 +93,7 @@ var demoBackBtn = document.getElementById("demo-back-btn");
     clearError();
     showView(viewVote, viewConfirm);
   });
-  demoCodeForm.addEventListener("submit", async function(event) {
-  event.preventDefault();
-
-  if (!/^\d{6}$/.test(demoCode.value.trim())) {
-    demoCodeError.hidden = false;
-    demoCode.focus();
-    return;
-  }
-
-  demoCodeError.hidden = true;
-
-  const { error } = await supabaseClient
-    .from("demo_events")
-    .insert({ event_type: "demo_vote_completed" });
-
-  if (error) {
-    alert("Chưa ghi nhận được lượt bình chọn. Vui lòng thử lại.");
-    console.error(error);
-    return;
-  }
-
-  demoCode.value = "";
-  showView(viewConfirm, viewDemoCode);
-});
-
-demoBackBtn.addEventListener("click", function () {
-  showView(viewVote, viewDemoCode);
-});
+ 
   const feedbackForm = document.getElementById("feedback-form");
   const feedbackText = document.getElementById("feedback-text");
   const feedbackStatus = document.getElementById("feedback-status");
@@ -147,6 +120,7 @@ demoBackBtn.addEventListener("click", function () {
 
     feedbackStatus.textContent = "Ý kiến đã được ghi nhận.";
     feedbackForm.reset();
+    showView(viewConfirm, viewDemoCode);
   });
     
 
