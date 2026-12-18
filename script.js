@@ -26,6 +26,7 @@ var demoBackBtn = document.getElementById("demo-back-btn");
   var form = document.getElementById("vote-form");
   var backBtn = document.getElementById("back-btn");
   var phone = document.getElementById("phone");
+  var phoneConsent = document.getElementById("phone-consent");
   var phoneField = phone.closest(".phone-field");
   var errorEl = document.getElementById("phone-error");
 
@@ -75,7 +76,7 @@ var demoBackBtn = document.getElementById("demo-back-btn");
   .from("demo_contacts")
   .insert({
     phone_number: phone.value.trim(),
-    phone_consent: true,
+    phone_consent: phoneConsent.checked,
     consented_at: new Date().toISOString()
   });
 
