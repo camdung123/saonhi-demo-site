@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thông báo bình chọn SaoNhi</title>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 650px;
+      margin: 40px auto;
+      padding: 20px;
+      background: #f5f6fa;
+      color: #222;
+    }
+    .panel {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px #0001;
+    }
+    button {
+      padding: 12px 20px;
+      border: 0;
+      border-radius: 8px;
+      background: #1677d2;
+      color: white;
+      cursor: pointer;
+    }
+    #status { margin-top: 15px; }
+    #count { font-size: 32px; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <div class="panel">
+    <h2>🔔 Thông báo bình chọn SaoNhi</h2>
+    <p>Trạng thái: <strong id="status">Đang kết nối...</strong></p>
+    <p>Bình chọn mới nhận: <span id="count">0</span></p>
+    <button id="enableSound">Bật âm thanh chuông</button>
+    <p id="lastNotice">Chưa có bình chọn mới.</p>
+  </div>
+
+  <script>
+     const SUPABASE_URL = "https://ruzlswcjfsohuhgkilnd.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_QPtxhh2LT7N7fCUNzGnYzA_G31YuQD2";
+
+
+    const client = window.supabase.createClient(
+      SUPABASE_URL,
+      SUPABASE_PUBLISHABLE_KEY
+    );
+
+    let soundEnabled = false;
+    let count = 0;
+    let audioContext;
+
+    document.getElementById("enableSound").addEventListener("click", async () => {
+      audioContext = new (window.AudioContext || window.webkitAudioContext)();
+      await audioContext.resume();
+      soundEnabled = true;
+      document.getElementById("enableSound").textContent = "Âm thanh đã bật";
+    });
+
+    function playBell() {
+      if (!soundEnabled || !audioContext) return;
+
+      const oscillator = audioContext.createOscillator();
+      const gain = audioContext.createGain();
+
+      oscillator.type = "sine";
+      oscillator.frequency.value = 880;
+      gain.gain.value = 0.15;
+
+      oscillator.connect(gain);
+      gain.connect(audioContext.destination);
+
+      oscillator.start();
+      oscillator.stop(audioContext.currentTime + 0.45);
+    }
+
+    client.channel("new-feedback-alert")
+      .on("postgres_changes", {
+        event: "INSERT",
+        schema: "public",
+        table: "vote_notifications"
+      }, () => {
+        count++;
+        document.getElementById("count").textContent = count;
+        document.getElementById("lastNotice").textContent =
+          "Có một bình chọn mới vừa được ghi nhận!";
+        playBell();
+      })
+      .subscribe((status) => {
+        document.getElementById("status").textContent =
+          status === "SUBSCRIBED"
+            ? "Đã kết nối, đang chờ bình chọn mới"
+            : status;
+      });
+  </script>
+</body>
+</html>
