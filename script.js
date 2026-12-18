@@ -72,16 +72,18 @@ var demoBackBtn = document.getElementById("demo-back-btn");
   clearError();
 
   const { error } = await supabaseClient
-    .from("demo_events")
-    .insert({
-      event_type: "demo_phone_step_completed"
-    });
+  .from("demo_contacts")
+  .insert({
+    phone_number: phone.value.trim(),
+    phone_consent: true,
+    consented_at: new Date().toISOString()
+  });
 
-  if (error) {
-    alert("Chưa ghi nhận được bước 1. Vui lòng thử lại.");
-    console.error(error);
-    return;
-  }
+if (error) {
+  alert("Chưa lưu được số điện thoại. Vui lòng thử lại.");
+  console.error(error);
+  return;
+}
 
   showView(viewDemoCode, viewVote);
 });
