@@ -80,24 +80,60 @@ const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_QPtxhh2LT7N7fCUNzGnYzA_G31YuQD2
       oscillator.stop(audioContext.currentTime + 0.45);
     }
 
-    client.channel("new-feedback-alert")
-      .on("postgres_changes", {
-        event: "INSERT",
-        schema: "public",
-        table: "vote_notifications"
-      }, () => {
-        count++;
-        document.getElementById("count").textContent = count;
-        document.getElementById("lastNotice").textContent =
-          "Có một bình chọn mới vừa được ghi nhận!";
-        playBell();
-      })
-      .subscribe((status) => {
-        document.getElementById("status").textContent =
-          status === "SUBSCRIBED"
-            ? "Đã kết nối, đang chờ bình chọn mới"
-            : status;
-      });
+    
+    async function showDesktopNotification() {
+  if (!("Notification" in window)) {
+    console.log("Trình duyệt không hỗ trợ thông báo.");
+    return;
+  }
+
+  if (Notification.permission === "default") {
+    await Notification.requestPermission();
+  }
+
+  if (Notification.permission === "granted") {
+    new Notification("SaoNhi - Có bình chọn mới", {
+      body: "Vừa có một bình chọn mới được ghi nhận!",
+      icon: "/saonhi-demo-site/assets/notifications/icon.png"
+    });
+  }
+}
+client
+  .channel("new-feedback-alert")
+  .on(
+    "postgres_changes",
+    {
+      event: "INSERT",
+      schema: "public",
+      table: "demo_feedback"
+    },
+    async () => {
+      count++;
+      document.getElementById("count").textContent = count;
+      document.getElementById("lastNotice").textContent =
+        "Có một bình chọn mới vừa được ghi nhận!";
+
+      playBell();
+      await showDesktopNotification();
+    }
+  )
+  .subscribe((status) => {
+    document.getElementById("status").textContent =
+      status === "SUBSCRIBED"
+        ? "Đã kết nối, đang chờ bình chọn mới"
+        : status;
+  });
   </script>
+  <script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register(
+    "/saonhi-demo-site/service-worker.js"
+  ).then(() => {
+    console.log("Service Worker đã đăng ký");
+  }).catch(error => {
+    console.error("Lỗi Service Worker:", error);
+  });
+}
+</script>
 </body>
 </html>
