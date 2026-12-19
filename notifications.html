@@ -82,21 +82,26 @@ const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_QPtxhh2LT7N7fCUNzGnYzA_G31YuQD2
 
     
     async function showDesktopNotification() {
-  if (!("Notification" in window)) {
-    console.log("Trình duyệt không hỗ trợ thông báo.");
+  if (!("serviceWorker" in navigator)) {
+    console.log("Trình duyệt không hỗ trợ Service Worker.");
     return;
   }
 
-  if (Notification.permission === "default") {
-    await Notification.requestPermission();
+  const permission = await Notification.requestPermission();
+
+  if (permission !== "granted") {
+    console.log("Chưa được cấp quyền thông báo.");
+    return;
   }
 
-  if (Notification.permission === "granted") {
-    new Notification("SaoNhi - Có bình chọn mới", {
-      body: "Vừa có một bình chọn mới được ghi nhận!",
-      icon: "/saonhi-demo-site/assets/notifications/icon.png"
-    });
-  }
+  const registration = await navigator.serviceWorker.ready;
+
+  await registration.showNotification("SaoNhi - Có bình chọn mới", {
+    body: "Vừa có một bình chọn mới được ghi nhận!",
+    icon: "/saonhi-demo-site/assets/notifications/icon.png",
+    tag: "saonhi-new-vote",
+    renotify: true
+  });
 }
 client
   .channel("new-feedback-alert")
