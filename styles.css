@@ -477,4 +477,21 @@ body {
     height: auto;
     border-radius: 14px;
   }
+} /* Hiển thị ảnh vừa khung trên máy tính */
+.children-photo {
+    width: 100%;
+    max-width: 100%;
+}
+
+.children-photo img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Không làm giao diện bị tràn ngang */
+@media (min-width: 861px) {
+    .children-photo {
+        max-width: 100%;
+    }
 }
