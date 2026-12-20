@@ -447,4 +447,34 @@ body {
     gap: 28px;
     padding: 30px 20px;
   }
+} 
+/* Hình ảnh 3 bé - SaoNhi */
+.children-photo {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 18px;
+  margin: 18px 0;
+}
+
+.children-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 18px;
+}
+
+/* Tối ưu trên điện thoại */
+@media (max-width: 768px) {
+  .children-photo {
+    width: 100%;
+    margin: 14px 0;
+    border-radius: 14px;
+  }
+
+  .children-photo img {
+    width: 100%;
+    height: auto;
+    border-radius: 14px;
+  }
 }
