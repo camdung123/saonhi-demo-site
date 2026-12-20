@@ -494,4 +494,43 @@ body {
     .children-photo {
         max-width: 100%;
     }
+} 
+
+/* FIX BỐ CỤC ẢNH VÀ KHUNG BÌNH CHỌN */
+.panel {
+    width: 100%;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+    grid-template-columns: minmax(0, 1fr) 280px;
+    gap: 28px;
+}
+
+.panel__visual,
+.panel__form {
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.children-photo {
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+}
+
+.children-photo img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+@media (max-width: 860px) {
+    .panel {
+        grid-template-columns: minmax(0, 1fr);
+        width: 100%;
+    }
 }
