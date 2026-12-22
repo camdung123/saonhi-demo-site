@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "a4b7d609-1c3f-4047-8573-085c89433dad",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 2048,
+  "height": 2048,
+  "platformSettings": {},
+  "subMetas": {
+    "JACKPOT2": {
+      "ver": "1.0.4",
+      "uuid": "86281eca-677c-4556-9f14-472e28eb5d80",
+      "rawTextureUuid": "a4b7d609-1c3f-4047-8573-085c89433dad",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -1,
+      "offsetY": 67.5,
+      "trimX": 2,
+      "trimY": 2,
+      "width": 2042,
+      "height": 1909,
+      "rawWidth": 2048,
+      "rawHeight": 2048,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

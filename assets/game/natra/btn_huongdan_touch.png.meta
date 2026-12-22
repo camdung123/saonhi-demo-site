@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "973749bf-a02d-42ac-8d2b-7e0e27b8f007",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 82,
+  "height": 77,
+  "platformSettings": {},
+  "subMetas": {
+    "btn_huongdan_touch": {
+      "ver": "1.0.4",
+      "uuid": "efd4b841-3d8a-4874-b88a-699d90f0e0b4",
+      "rawTextureUuid": "973749bf-a02d-42ac-8d2b-7e0e27b8f007",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0.5,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 82,
+      "height": 76,
+      "rawWidth": 82,
+      "rawHeight": 77,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

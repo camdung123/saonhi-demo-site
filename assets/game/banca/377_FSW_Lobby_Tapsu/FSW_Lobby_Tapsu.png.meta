@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "49cedd1d-26c8-416d-a3ba-15b89c6ac649",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 633,
+  "height": 631,
+  "platformSettings": {},
+  "subMetas": {
+    "FSW_Lobby_Tapsu": {
+      "ver": "1.0.4",
+      "uuid": "35e88583-b389-4805-82a0-f57220a807fd",
+      "rawTextureUuid": "49cedd1d-26c8-416d-a3ba-15b89c6ac649",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -0.5,
+      "offsetY": -4.5,
+      "trimX": 2,
+      "trimY": 11,
+      "width": 628,
+      "height": 618,
+      "rawWidth": 633,
+      "rawHeight": 631,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

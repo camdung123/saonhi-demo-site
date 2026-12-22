@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "2b680fac-edb4-40f6-b022-6362dcb06614",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 268,
+  "height": 78,
+  "platformSettings": {},
+  "subMetas": {
+    "napgold-btn": {
+      "ver": "1.0.4",
+      "uuid": "27caca3b-2071-411f-a0c9-c49b9683bc1c",
+      "rawTextureUuid": "2b680fac-edb4-40f6-b022-6362dcb06614",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 268,
+      "height": 78,
+      "rawWidth": 268,
+      "rawHeight": 78,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

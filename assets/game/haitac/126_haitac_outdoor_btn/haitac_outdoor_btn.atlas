@@ -1,0 +1,90 @@
+
+GAMEBONUS_PACKED.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chest/Frame 1
+  rotate: true
+  xy: 882, 629
+  size: 393, 229
+  orig: 394, 231
+  offset: 0, 0
+  index: -1
+chest/Frame 1 glow
+  rotate: true
+  xy: 338, 582
+  size: 440, 280
+  orig: 443, 284
+  offset: 3, 2
+  index: -1
+chest/Frame 2
+  rotate: true
+  xy: 876, 204
+  size: 393, 229
+  orig: 394, 231
+  offset: 0, 0
+  index: -1
+chest/Frame 3
+  rotate: true
+  xy: 641, 195
+  size: 393, 233
+  orig: 394, 244
+  offset: 0, 0
+  index: -1
+chest/Frame 4
+  rotate: true
+  xy: 620, 629
+  size: 393, 260
+  orig: 394, 262
+  offset: 0, 0
+  index: -1
+chest/Frame 5
+  rotate: true
+  xy: 347, 187
+  size: 393, 292
+  orig: 394, 295
+  offset: 0, 0
+  index: -1
+chest/Frame 5 glow
+  rotate: true
+  xy: 2, 136
+  size: 440, 343
+  orig: 443, 348
+  offset: 3, 2
+  index: -1
+result/haitac_outdoor_item_1
+  rotate: false
+  xy: 2, 2
+  size: 145, 132
+  orig: 148, 134
+  offset: 2, 1
+  index: -1
+result/haitac_outdoor_item_2
+  rotate: false
+  xy: 149, 2
+  size: 145, 132
+  orig: 148, 134
+  offset: 2, 1
+  index: -1
+result/haitac_outdoor_item_3
+  rotate: false
+  xy: 296, 2
+  size: 145, 132
+  orig: 148, 134
+  offset: 2, 1
+  index: -1
+result/haitac_outdoor_item_4
+  rotate: false
+  xy: 443, 9
+  size: 145, 132
+  orig: 148, 134
+  offset: 2, 1
+  index: -1
+result/haitac_outdoor_item_5
+  rotate: false
+  xy: 590, 10
+  size: 145, 132
+  orig: 148, 134
+  offset: 2, 1
+  index: -1

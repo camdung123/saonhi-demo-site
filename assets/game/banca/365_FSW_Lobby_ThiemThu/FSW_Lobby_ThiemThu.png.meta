@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "77dd1b3d-5771-43c4-b7ee-beed7c9640c1",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 1128,
+  "height": 1033,
+  "platformSettings": {},
+  "subMetas": {
+    "FSW_Lobby_ThiemThu": {
+      "ver": "1.0.4",
+      "uuid": "d1356824-c40f-402d-985b-dda54e12a0bf",
+      "rawTextureUuid": "77dd1b3d-5771-43c4-b7ee-beed7c9640c1",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -5.5,
+      "offsetY": -0.5,
+      "trimX": 1,
+      "trimY": 2,
+      "width": 1115,
+      "height": 1030,
+      "rawWidth": 1128,
+      "rawHeight": 1033,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

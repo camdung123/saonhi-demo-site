@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "921fcd84-8eb1-4191-8220-80ad6bd52910",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 60,
+  "height": 61,
+  "platformSettings": {},
+  "subMetas": {
+    "mail-delete-icon": {
+      "ver": "1.0.4",
+      "uuid": "4321b1f5-f6c1-4e3b-ab0b-3a39936cfddd",
+      "rawTextureUuid": "921fcd84-8eb1-4191-8220-80ad6bd52910",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 60,
+      "height": 61,
+      "rawWidth": 60,
+      "rawHeight": 61,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

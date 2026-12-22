@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "5694ef2a-e320-4343-ae52-4365c5eef6f8",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 615,
+  "height": 615,
+  "platformSettings": {},
+  "subMetas": {
+    "zalo-icon": {
+      "ver": "1.0.4",
+      "uuid": "f524edd9-0b56-4bc3-b5e2-c795b26ac097",
+      "rawTextureUuid": "5694ef2a-e320-4343-ae52-4365c5eef6f8",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 3,
+      "offsetY": 0.5,
+      "trimX": 7,
+      "trimY": 3,
+      "width": 607,
+      "height": 608,
+      "rawWidth": 615,
+      "rawHeight": 615,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

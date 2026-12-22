@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "c3843a35-d5e9-4eda-929a-b013c59aba4d",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 1043,
+  "height": 1022,
+  "platformSettings": {},
+  "subMetas": {
+    "UI_Jackpot_Natra_BonusG": {
+      "ver": "1.0.4",
+      "uuid": "d250efbd-3eea-43ab-9e2e-9d80c15165d1",
+      "rawTextureUuid": "c3843a35-d5e9-4eda-929a-b013c59aba4d",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -2,
+      "offsetY": -0.5,
+      "trimX": 2,
+      "trimY": 3,
+      "width": 1035,
+      "height": 1017,
+      "rawWidth": 1043,
+      "rawHeight": 1022,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

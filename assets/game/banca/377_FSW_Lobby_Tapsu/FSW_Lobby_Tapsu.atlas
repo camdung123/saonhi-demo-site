@@ -1,0 +1,188 @@
+
+FSW_Lobby_Tapsu.png
+size: 633,631
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Electricity 014 Charge Radial/Electricity 014  (1)
+  rotate: true
+  xy: 307, 486
+  size: 94, 104
+  orig: 125, 125
+  offset: 9, 13
+  index: -1
+Electricity 014 Charge Radial/Electricity 014  (2)
+  rotate: false
+  xy: 534, 168
+  size: 96, 100
+  orig: 125, 125
+  offset: 3, 13
+  index: -1
+Electricity 014 Charge Radial/Electricity 014  (3)
+  rotate: false
+  xy: 502, 363
+  size: 117, 95
+  orig: 125, 125
+  offset: 0, 16
+  index: -1
+Electricity 014 Charge Radial/Electricity 014  (4)
+  rotate: false
+  xy: 473, 270
+  size: 116, 91
+  orig: 125, 125
+  offset: 1, 17
+  index: -1
+Electricity 014 Charge Radial/Electricity 014  (5)
+  rotate: false
+  xy: 511, 80
+  size: 111, 86
+  orig: 125, 125
+  offset: 6, 19
+  index: -1
+Electricity 014 Charge Radial/Electricity 014  (6)
+  rotate: false
+  xy: 419, 177
+  size: 113, 91
+  orig: 125, 125
+  offset: 7, 22
+  index: -1
+Electricity 014 Charge Radial/Electricity 014  (7)
+  rotate: false
+  xy: 397, 81
+  size: 112, 94
+  orig: 125, 125
+  offset: 3, 17
+  index: -1
+Electricity 014 Charge Radial/Electricity 014  (8)
+  rotate: true
+  xy: 406, 382
+  size: 102, 94
+  orig: 125, 125
+  offset: 6, 17
+  index: -1
+Electricity 014 Charge Radial/Electricity 014  (9)
+  rotate: false
+  xy: 307, 382
+  size: 97, 102
+  orig: 125, 125
+  offset: 9, 9
+  index: -1
+EyeR
+  rotate: true
+  xy: 292, 184
+  size: 29, 79
+  orig: 29, 79
+  offset: 0, 0
+  index: -1
+Face
+  rotate: false
+  xy: 419, 296
+  size: 52, 84
+  orig: 52, 84
+  offset: 0, 0
+  index: -1
+Head
+  rotate: false
+  xy: 207, 14
+  size: 125, 162
+  orig: 125, 162
+  offset: 0, 0
+  index: -1
+Head_Glow
+  rotate: false
+  xy: 127, 178
+  size: 163, 199
+  orig: 163, 199
+  offset: 0, 0
+  index: -1
+LaserGun
+  rotate: false
+  xy: 334, 40
+  size: 61, 142
+  orig: 61, 142
+  offset: 0, 0
+  index: -1
+TopHead
+  rotate: false
+  xy: 292, 215
+  size: 125, 162
+  orig: 125, 162
+  offset: 0, 0
+  index: -1
+bongbong
+  rotate: false
+  xy: 127, 162
+  size: 14, 14
+  orig: 14, 14
+  offset: 0, 0
+  index: -1
+bucchua1
+  rotate: false
+  xy: 419, 528
+  size: 131, 101
+  orig: 131, 101
+  offset: 0, 0
+  index: -1
+da2
+  rotate: false
+  xy: 2, 11
+  size: 203, 148
+  orig: 203, 148
+  offset: 0, 0
+  index: -1
+fin1
+  rotate: true
+  xy: 502, 460
+  size: 66, 129
+  orig: 66, 129
+  offset: 0, 0
+  index: -1
+fin2
+  rotate: true
+  xy: 111, 379
+  size: 37, 187
+  orig: 39, 187
+  offset: 2, 0
+  index: -1
+rongreu
+  rotate: false
+  xy: 552, 545
+  size: 64, 84
+  orig: 64, 84
+  offset: 0, 0
+  index: -1
+rongreu1
+  rotate: false
+  xy: 2, 378
+  size: 107, 251
+  orig: 107, 251
+  offset: 0, 0
+  index: -1
+rongreu2
+  rotate: true
+  xy: 307, 582
+  size: 47, 110
+  orig: 47, 110
+  offset: 0, 0
+  index: -1
+rongreu3
+  rotate: false
+  xy: 111, 418
+  size: 81, 211
+  orig: 83, 211
+  offset: 2, 0
+  index: -1
+texttapsu
+  rotate: true
+  xy: 2, 161
+  size: 215, 123
+  orig: 215, 123
+  offset: 0, 0
+  index: -1
+texttapsu_light
+  rotate: true
+  xy: 194, 426
+  size: 203, 111
+  orig: 215, 123
+  offset: 6, 11
+  index: -1

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "95059096-cb45-48e7-a62a-7dc17999647b",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 150,
+  "height": 60,
+  "platformSettings": {},
+  "subMetas": {
+    "tatca-tab-active": {
+      "ver": "1.0.4",
+      "uuid": "f83b23cd-8ec2-4c2c-a19e-eb0413bb4a03",
+      "rawTextureUuid": "95059096-cb45-48e7-a62a-7dc17999647b",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0.5,
+      "trimX": 33,
+      "trimY": 15,
+      "width": 84,
+      "height": 29,
+      "rawWidth": 150,
+      "rawHeight": 60,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

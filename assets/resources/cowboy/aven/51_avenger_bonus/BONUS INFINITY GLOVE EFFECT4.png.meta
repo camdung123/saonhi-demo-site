@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "ee56737a-f91d-4107-854a-46e3ef5ace6d",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 512,
+  "height": 512,
+  "platformSettings": {},
+  "subMetas": {
+    "BONUS INFINITY GLOVE EFFECT4": {
+      "ver": "1.0.4",
+      "uuid": "6e247eef-d760-47d2-83f7-705f64fd5034",
+      "rawTextureUuid": "ee56737a-f91d-4107-854a-46e3ef5ace6d",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -31,
+      "offsetY": 12.5,
+      "trimX": 5,
+      "trimY": 1,
+      "width": 440,
+      "height": 485,
+      "rawWidth": 512,
+      "rawHeight": 512,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

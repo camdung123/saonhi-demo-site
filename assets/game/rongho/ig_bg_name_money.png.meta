@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "914d4450-f1b9-4682-86ec-0957e3245540",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 118,
+  "height": 59,
+  "platformSettings": {},
+  "subMetas": {
+    "ig_bg_name_money": {
+      "ver": "1.0.4",
+      "uuid": "d07722b1-d24f-454b-af34-10f76583fd20",
+      "rawTextureUuid": "914d4450-f1b9-4682-86ec-0957e3245540",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 118,
+      "height": 59,
+      "rawWidth": 118,
+      "rawHeight": 59,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

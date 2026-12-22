@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "edc7a35f-9cca-4721-92fa-2ca03d151105",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 614,
+  "height": 1,
+  "platformSettings": {},
+  "subMetas": {
+    "table-dalily-chuyenkhoan-line": {
+      "ver": "1.0.4",
+      "uuid": "bf194d6a-1e27-44ee-82c5-f151ae06b62f",
+      "rawTextureUuid": "edc7a35f-9cca-4721-92fa-2ca03d151105",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 614,
+      "height": 1,
+      "rawWidth": 614,
+      "rawHeight": 1,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

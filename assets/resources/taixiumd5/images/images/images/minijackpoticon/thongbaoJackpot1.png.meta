@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "bb5a6336-4bf9-46d1-9bb1-e79990371862",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 258,
+  "height": 16,
+  "platformSettings": {},
+  "subMetas": {
+    "thongbaoJackpot1": {
+      "ver": "1.0.4",
+      "uuid": "7d844d78-b42d-49df-a924-8ded114b5b8e",
+      "rawTextureUuid": "bb5a6336-4bf9-46d1-9bb1-e79990371862",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 258,
+      "height": 16,
+      "rawWidth": 258,
+      "rawHeight": 16,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

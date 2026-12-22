@@ -1,0 +1,83 @@
+
+skeleton.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+W1
+  rotate: false
+  xy: 2, 137
+  size: 135, 49
+  orig: 135, 49
+  offset: 0, 0
+  index: -1
+W2
+  rotate: false
+  xy: 2, 86
+  size: 135, 49
+  orig: 135, 49
+  offset: 0, 0
+  index: -1
+W3
+  rotate: false
+  xy: 139, 83
+  size: 135, 49
+  orig: 135, 49
+  offset: 0, 0
+  index: -1
+W4
+  rotate: false
+  xy: 2, 35
+  size: 135, 49
+  orig: 135, 49
+  offset: 0, 0
+  index: -1
+WILD
+  rotate: false
+  xy: 139, 32
+  size: 135, 49
+  orig: 135, 49
+  offset: 0, 0
+  index: -1
+WL
+  rotate: false
+  xy: 2, 188
+  size: 182, 96
+  orig: 182, 96
+  offset: 0, 0
+  index: -1
+as1
+  rotate: true
+  xy: 494, 18
+  size: 120, 10
+  orig: 120, 10
+  offset: 0, 0
+  index: -1
+khung
+  rotate: true
+  xy: 355, 2
+  size: 136, 137
+  orig: 136, 137
+  offset: 0, 0
+  index: -1
+long
+  rotate: true
+  xy: 276, 60
+  size: 72, 77
+  orig: 72, 77
+  offset: 0, 0
+  index: -1
+pirate
+  rotate: true
+  xy: 355, 140
+  size: 144, 150
+  orig: 144, 150
+  offset: 0, 0
+  index: -1
+slot_ui_cut_png_0007_WILD
+  rotate: false
+  xy: 186, 134
+  size: 167, 150
+  orig: 167, 150
+  offset: 0, 0
+  index: -1

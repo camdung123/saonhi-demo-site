@@ -1,0 +1,47 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "automodia",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.575,
+  "sample": 40,
+  "speed": 0.7,
+  "wrapMode": 0,
+  "curveData": {
+    "props": {
+      "position": [
+        {
+          "frame": 0,
+          "value": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "frame": 0.575,
+          "value": [
+            220.896,
+            119.977,
+            0
+          ]
+        }
+      ],
+      "opacity": [
+        {
+          "frame": 0.375,
+          "value": 255
+        },
+        {
+          "frame": 0.45,
+          "value": 255
+        },
+        {
+          "frame": 0.575,
+          "value": 0
+        }
+      ]
+    }
+  },
+  "events": []
+}

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "4c21c2fe-e260-4ed3-89c4-a1035f410c85",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 121,
+  "height": 121,
+  "platformSettings": {},
+  "subMetas": {
+    "ld_download_circle_bg": {
+      "ver": "1.0.4",
+      "uuid": "b0b85db9-5d3d-4e11-ab61-8a2981a0beca",
+      "rawTextureUuid": "4c21c2fe-e260-4ed3-89c4-a1035f410c85",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 121,
+      "height": 121,
+      "rawWidth": 121,
+      "rawHeight": 121,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

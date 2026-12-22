@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "afe15fa0-5971-4d95-beca-17c3353d426d",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 735,
+  "height": 30,
+  "platformSettings": {},
+  "subMetas": {
+    "chonloaigame": {
+      "ver": "1.0.4",
+      "uuid": "5d674386-7947-40d5-bb27-262f7116f1d8",
+      "rawTextureUuid": "afe15fa0-5971-4d95-beca-17c3353d426d",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 735,
+      "height": 30,
+      "rawWidth": 735,
+      "rawHeight": 30,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,391 @@
+
+FSW_Lobby_ThiemThu.png
+size: 1128,1033
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+CaDB_x16
+  rotate: false
+  xy: 549, 719
+  size: 47, 25
+  orig: 47, 25
+  offset: 0, 0
+  index: -1
+CaDB_x16_A
+  rotate: false
+  xy: 773, 863
+  size: 47, 25
+  orig: 47, 25
+  offset: 0, 0
+  index: -1
+CaDB_x32
+  rotate: true
+  xy: 748, 201
+  size: 57, 30
+  orig: 57, 30
+  offset: 0, 0
+  index: -1
+CaDB_x32_A
+  rotate: true
+  xy: 748, 142
+  size: 57, 30
+  orig: 57, 30
+  offset: 0, 0
+  index: -1
+CaDB_x8
+  rotate: false
+  xy: 834, 23
+  size: 35, 28
+  orig: 35, 28
+  offset: 0, 0
+  index: -1
+CaDB_x88
+  rotate: false
+  xy: 285, 303
+  size: 64, 33
+  orig: 64, 33
+  offset: 0, 0
+  index: -1
+CaDB_x88_A
+  rotate: false
+  xy: 138, 14
+  size: 64, 33
+  orig: 64, 33
+  offset: 0, 0
+  index: -1
+CaDB_x8_A
+  rotate: false
+  xy: 1058, 97
+  size: 35, 28
+  orig: 35, 28
+  offset: 0, 0
+  index: -1
+FX/F_30
+  rotate: false
+  xy: 598, 430
+  size: 176, 170
+  orig: 1280, 720
+  offset: 557, 277
+  index: -1
+FX/F_32
+  rotate: false
+  xy: 598, 602
+  size: 176, 181
+  orig: 1280, 720
+  offset: 557, 270
+  index: -1
+FX/F_34
+  rotate: false
+  xy: 427, 508
+  size: 169, 186
+  orig: 1280, 720
+  offset: 558, 266
+  index: -1
+FX/F_36
+  rotate: true
+  xy: 598, 260
+  size: 168, 180
+  orig: 1280, 720
+  offset: 558, 270
+  index: -1
+FX/F_38
+  rotate: true
+  xy: 419, 338
+  size: 168, 177
+  orig: 1280, 720
+  offset: 559, 270
+  index: -1
+FX/F_40
+  rotate: false
+  xy: 776, 481
+  size: 174, 178
+  orig: 1280, 720
+  offset: 558, 268
+  index: -1
+FX/F_42
+  rotate: false
+  xy: 776, 661
+  size: 179, 181
+  orig: 1280, 720
+  offset: 556, 270
+  index: -1
+FX/F_44
+  rotate: false
+  xy: 248, 510
+  size: 177, 184
+  orig: 1280, 720
+  offset: 556, 270
+  index: -1
+FX/F_46
+  rotate: false
+  xy: 952, 478
+  size: 173, 176
+  orig: 1280, 720
+  offset: 556, 270
+  index: -1
+FX/F_48
+  rotate: false
+  xy: 780, 304
+  size: 170, 175
+  orig: 1280, 720
+  offset: 556, 270
+  index: -1
+FX/F_50
+  rotate: false
+  xy: 952, 296
+  size: 171, 180
+  orig: 1280, 720
+  offset: 556, 267
+  index: -1
+FX/F_52
+  rotate: false
+  xy: 957, 656
+  size: 169, 172
+  orig: 1280, 720
+  offset: 559, 272
+  index: -1
+FX/F_54
+  rotate: true
+  xy: 780, 131
+  size: 171, 169
+  orig: 1280, 720
+  offset: 559, 275
+  index: -1
+FX/F_56
+  rotate: false
+  xy: 390, 169
+  size: 175, 167
+  orig: 1280, 720
+  offset: 558, 276
+  index: -1
+FX/F_58
+  rotate: false
+  xy: 951, 127
+  size: 175, 167
+  orig: 1280, 720
+  offset: 558, 277
+  index: -1
+KingFrog/bung
+  rotate: false
+  xy: 600, 890
+  size: 230, 141
+  orig: 230, 141
+  offset: 0, 0
+  index: -1
+KingFrog/chan
+  rotate: false
+  xy: 390, 47
+  size: 161, 120
+  orig: 161, 120
+  offset: 0, 0
+  index: -1
+KingFrog/chantruoc
+  rotate: true
+  xy: 562, 785
+  size: 103, 209
+  orig: 103, 209
+  offset: 0, 0
+  index: -1
+KingFrog/chantruoc_khop
+  rotate: true
+  xy: 553, 26
+  size: 110, 161
+  orig: 110, 161
+  offset: 0, 0
+  index: -1
+KingFrog/conmat
+  rotate: true
+  xy: 248, 746
+  size: 27, 24
+  orig: 27, 24
+  offset: 0, 0
+  index: -1
+KingFrog/giap1
+  rotate: false
+  xy: 285, 338
+  size: 132, 170
+  orig: 132, 170
+  offset: 0, 0
+  index: -1
+KingFrog/giap2
+  rotate: false
+  xy: 230, 112
+  size: 158, 184
+  orig: 158, 184
+  offset: 0, 0
+  index: -1
+KingFrog/giap3
+  rotate: false
+  xy: 832, 844
+  size: 222, 187
+  orig: 222, 187
+  offset: 0, 0
+  index: -1
+KingFrog/giap4
+  rotate: false
+  xy: 274, 696
+  size: 218, 127
+  orig: 218, 127
+  offset: 0, 0
+  index: -1
+KingFrog/mieng
+  rotate: true
+  xy: 138, 49
+  size: 242, 90
+  orig: 242, 90
+  offset: 0, 0
+  index: -1
+KingFrog/shadow
+  rotate: true
+  xy: 1056, 830
+  size: 201, 63
+  orig: 201, 63
+  offset: 0, 0
+  index: -1
+KingFrog/than
+  rotate: true
+  xy: 2, 502
+  size: 271, 244
+  orig: 271, 244
+  offset: 0, 0
+  index: -1
+KingFrog/vai2
+  rotate: false
+  xy: 2, 775
+  size: 270, 256
+  orig: 270, 256
+  offset: 0, 0
+  index: -1
+Sparkle
+  rotate: false
+  xy: 915, 56
+  size: 69, 69
+  orig: 69, 69
+  offset: 0, 0
+  index: -1
+Tab
+  rotate: false
+  xy: 834, 53
+  size: 79, 76
+  orig: 79, 76
+  offset: 0, 0
+  index: -1
+Tab_FX
+  rotate: false
+  xy: 716, 13
+  size: 116, 116
+  orig: 116, 116
+  offset: 0, 0
+  index: -1
+Thiemthu
+  rotate: false
+  xy: 274, 825
+  size: 286, 78
+  orig: 286, 78
+  offset: 0, 0
+  index: -1
+Thuphuc
+  rotate: true
+  xy: 225, 298
+  size: 202, 58
+  orig: 202, 58
+  offset: 0, 0
+  index: -1
+bubble
+  rotate: true
+  xy: 834, 2
+  size: 19, 18
+  orig: 19, 18
+  offset: 0, 0
+  index: -1
+bubble2
+  rotate: false
+  xy: 248, 723
+  size: 24, 21
+  orig: 24, 21
+  offset: 0, 0
+  index: -1
+buc
+  rotate: false
+  xy: 274, 905
+  size: 324, 126
+  orig: 324, 126
+  offset: 0, 0
+  index: -1
+dia
+  rotate: false
+  xy: 986, 64
+  size: 70, 61
+  orig: 70, 61
+  offset: 0, 0
+  index: -1
+glow
+  rotate: false
+  xy: 2, 293
+  size: 221, 207
+  orig: 256, 256
+  offset: 19, 20
+  index: -1
+sanho1
+  rotate: true
+  xy: 567, 138
+  size: 120, 179
+  orig: 133, 215
+  offset: 13, 0
+  index: -1
+sanho2
+  rotate: false
+  xy: 494, 727
+  size: 53, 96
+  orig: 53, 96
+  offset: 0, 0
+  index: -1
+sanho3
+  rotate: true
+  xy: 230, 41
+  size: 69, 117
+  orig: 69, 117
+  offset: 0, 0
+  index: -1
+sanho4
+  rotate: false
+  xy: 349, 52
+  size: 26, 58
+  orig: 26, 58
+  offset: 0, 0
+  index: -1
+sanho5
+  rotate: false
+  xy: 549, 746
+  size: 47, 37
+  orig: 47, 37
+  offset: 0, 0
+  index: -1
+sanho6
+  rotate: false
+  xy: 567, 262
+  size: 27, 30
+  orig: 27, 30
+  offset: 0, 0
+  index: -1
+sanho7
+  rotate: false
+  xy: 567, 294
+  size: 29, 42
+  orig: 36, 45
+  offset: 7, 3
+  index: -1
+sanho8
+  rotate: false
+  xy: 351, 309
+  size: 18, 27
+  orig: 18, 27
+  offset: 0, 0
+  index: -1
+xu
+  rotate: true
+  xy: 2, 13
+  size: 278, 134
+  orig: 278, 134
+  offset: 0, 0
+  index: -1

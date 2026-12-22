@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "83056e46-9da7-4426-b658-64cd27631de8",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 621,
+  "height": 463,
+  "platformSettings": {},
+  "subMetas": {
+    "tygia-help": {
+      "ver": "1.0.4",
+      "uuid": "280c7883-3cad-4a1b-be71-c83175527c3d",
+      "rawTextureUuid": "83056e46-9da7-4426-b658-64cd27631de8",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 621,
+      "height": 463,
+      "rawWidth": 621,
+      "rawHeight": 463,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

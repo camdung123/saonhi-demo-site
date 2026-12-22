@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "8078425b-720a-4271-b81a-fcc27a75bf0d",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 140,
+  "height": 45,
+  "platformSettings": {},
+  "subMetas": {
+    "daythua-btn": {
+      "ver": "1.0.4",
+      "uuid": "8a27b9c0-a203-4036-933b-9d895cd7822b",
+      "rawTextureUuid": "8078425b-720a-4271-b81a-fcc27a75bf0d",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 140,
+      "height": 45,
+      "rawWidth": 140,
+      "rawHeight": 45,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

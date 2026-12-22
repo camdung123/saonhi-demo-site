@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "f420ace9-c2fe-48ff-9ab4-3569bff26f7b",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 133,
+  "height": 133,
+  "platformSettings": {},
+  "subMetas": {
+    "icLoadingBattle": {
+      "ver": "1.0.4",
+      "uuid": "f4235a4f-d2a0-4d01-b72b-5b67ea1fa328",
+      "rawTextureUuid": "f420ace9-c2fe-48ff-9ab4-3569bff26f7b",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 133,
+      "height": 133,
+      "rawWidth": 133,
+      "rawHeight": 133,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

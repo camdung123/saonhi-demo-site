@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "aa9031d3-083f-494d-a132-19a7b46565d1",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 223,
+  "height": 40,
+  "platformSettings": {},
+  "subMetas": {
+    "dakichhoat-btn": {
+      "ver": "1.0.4",
+      "uuid": "bfaef448-b891-4dc5-a747-de00f2ddc034",
+      "rawTextureUuid": "aa9031d3-083f-494d-a132-19a7b46565d1",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 223,
+      "height": 40,
+      "rawWidth": 223,
+      "rawHeight": 40,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

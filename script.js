@@ -86,7 +86,8 @@ if (error) {
   return;
 }
 
-  showView(viewDemoCode, viewVote);
+  alert("Bạn đã tiếp tục thành công!");
+showView(viewDemoCode, viewVote);
 });
 
   phone.addEventListener("input", clearError);

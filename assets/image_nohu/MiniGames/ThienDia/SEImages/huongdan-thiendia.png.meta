@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "196611ec-7811-46d6-b5f8-13eb4190862f",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 1100,
+  "height": 1721,
+  "platformSettings": {},
+  "subMetas": {
+    "huongdan-thiendia": {
+      "ver": "1.0.4",
+      "uuid": "356085df-5350-4477-af06-6622c65ef99a",
+      "rawTextureUuid": "196611ec-7811-46d6-b5f8-13eb4190862f",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -1,
+      "offsetY": 8,
+      "trimX": 0,
+      "trimY": 3,
+      "width": 1098,
+      "height": 1699,
+      "rawWidth": 1100,
+      "rawHeight": 1721,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,34 @@
+
+su kien.png
+size: 256,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+FX/elip
+  rotate: false
+  xy: 111, 24
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+char_sukien
+  rotate: false
+  xy: 2, 2
+  size: 107, 120
+  orig: 107, 120
+  offset: 0, 0
+  index: -1
+text_kien
+  rotate: false
+  xy: 111, 76
+  size: 72, 46
+  orig: 72, 46
+  offset: 0, 0
+  index: -1
+text_su
+  rotate: false
+  xy: 185, 79
+  size: 49, 43
+  orig: 49, 43
+  offset: 0, 0
+  index: -1

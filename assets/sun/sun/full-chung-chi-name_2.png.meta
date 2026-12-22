@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "16f7a8de-5d22-41fd-ab13-8ad5e7d41a31",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 755,
+  "height": 207,
+  "platformSettings": {},
+  "subMetas": {
+    "full-chung-chi-name_2": {
+      "ver": "1.0.4",
+      "uuid": "ceab4611-f0c2-4abc-8a3c-788e892a21d2",
+      "rawTextureUuid": "16f7a8de-5d22-41fd-ab13-8ad5e7d41a31",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 755,
+      "height": 207,
+      "rawWidth": 755,
+      "rawHeight": 207,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "5541231e-fe99-4caa-9c25-d96ad72c7eec",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 122,
+  "height": 45,
+  "platformSettings": {},
+  "subMetas": {
+    "icoViber": {
+      "ver": "1.0.4",
+      "uuid": "76d84e79-a23b-4b67-8588-d98ddf0e786d",
+      "rawTextureUuid": "5541231e-fe99-4caa-9c25-d96ad72c7eec",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0.5,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 122,
+      "height": 44,
+      "rawWidth": 122,
+      "rawHeight": 45,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

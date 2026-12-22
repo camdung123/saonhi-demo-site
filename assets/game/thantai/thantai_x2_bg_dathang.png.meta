@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "2a88e082-8f66-46a6-bda9-53a3e227b894",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 403,
+  "height": 132,
+  "platformSettings": {},
+  "subMetas": {
+    "thantai_x2_bg_dathang": {
+      "ver": "1.0.4",
+      "uuid": "ec0a0d63-9c55-40be-aa48-5c30bffc6103",
+      "rawTextureUuid": "2a88e082-8f66-46a6-bda9-53a3e227b894",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 403,
+      "height": 132,
+      "rawWidth": 403,
+      "rawHeight": 132,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

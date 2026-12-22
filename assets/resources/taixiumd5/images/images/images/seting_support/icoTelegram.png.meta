@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "947c49f1-1b79-4188-9f71-9d277f21bf01",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 322,
+  "height": 90,
+  "platformSettings": {},
+  "subMetas": {
+    "icoTelegram": {
+      "ver": "1.0.4",
+      "uuid": "77ae9150-d4d5-43e1-8e2b-47368049c09e",
+      "rawTextureUuid": "947c49f1-1b79-4188-9f71-9d277f21bf01",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 322,
+      "height": 90,
+      "rawWidth": 322,
+      "rawHeight": 90,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

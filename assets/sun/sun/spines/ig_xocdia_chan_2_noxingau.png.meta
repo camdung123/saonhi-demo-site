@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "fa839bb9-5a61-44c3-8163-0ed94cf85a76",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 396,
+  "height": 234,
+  "platformSettings": {},
+  "subMetas": {
+    "ig_xocdia_chan_2_noxingau": {
+      "ver": "1.0.4",
+      "uuid": "376ba199-bb3a-453d-9983-995ad21a257d",
+      "rawTextureUuid": "fa839bb9-5a61-44c3-8163-0ed94cf85a76",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 396,
+      "height": 234,
+      "rawWidth": 396,
+      "rawHeight": 234,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

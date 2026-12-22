@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "19ed25ad-b59c-4d19-8a05-f4a2e5e35c5c",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 150,
+  "height": 60,
+  "platformSettings": {},
+  "subMetas": {
+    "slotgame-tab": {
+      "ver": "1.0.4",
+      "uuid": "33c740a3-7257-4fac-bbc5-e6e04b0e3acf",
+      "rawTextureUuid": "19ed25ad-b59c-4d19-8a05-f4a2e5e35c5c",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 1,
+      "trimY": 17,
+      "width": 148,
+      "height": 26,
+      "rawWidth": 150,
+      "rawHeight": 60,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

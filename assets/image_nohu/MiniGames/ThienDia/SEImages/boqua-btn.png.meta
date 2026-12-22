@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "7f215ba7-4590-4cf5-837a-a15a4a5ef210",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 176,
+  "height": 73,
+  "platformSettings": {},
+  "subMetas": {
+    "boqua-btn": {
+      "ver": "1.0.4",
+      "uuid": "42ff7f25-5bd9-4a6e-9d34-8cdbc80df7da",
+      "rawTextureUuid": "7f215ba7-4590-4cf5-837a-a15a4a5ef210",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 176,
+      "height": 73,
+      "rawWidth": 176,
+      "rawHeight": 73,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

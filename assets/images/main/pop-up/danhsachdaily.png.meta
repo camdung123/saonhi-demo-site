@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "475843fd-5915-421c-8f53-116b13ffbe57",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 374,
+  "height": 43,
+  "platformSettings": {},
+  "subMetas": {
+    "danhsachdaily": {
+      "ver": "1.0.4",
+      "uuid": "1ed89675-71f6-4ad4-b083-8d9a53f5c01f",
+      "rawTextureUuid": "475843fd-5915-421c-8f53-116b13ffbe57",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 374,
+      "height": 43,
+      "rawWidth": 374,
+      "rawHeight": 43,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

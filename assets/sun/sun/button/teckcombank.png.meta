@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "5d9ae8a8-4806-4785-a3ac-972eb604cd2c",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 209,
+  "height": 45,
+  "platformSettings": {},
+  "subMetas": {
+    "teckcombank": {
+      "ver": "1.0.4",
+      "uuid": "e859d039-3a89-4848-8f3e-e1f802591205",
+      "rawTextureUuid": "5d9ae8a8-4806-4785-a3ac-972eb604cd2c",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -0.5,
+      "offsetY": -2,
+      "trimX": 0,
+      "trimY": 7,
+      "width": 208,
+      "height": 35,
+      "rawWidth": 209,
+      "rawHeight": 45,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

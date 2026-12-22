@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "50740646-77d2-4fa2-b927-fa17c3768524",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 755,
+  "height": 207,
+  "platformSettings": {},
+  "subMetas": {
+    "logo soyoy": {
+      "ver": "1.0.4",
+      "uuid": "1cfb497a-4a01-4bec-80db-079e410c4663",
+      "rawTextureUuid": "50740646-77d2-4fa2-b927-fa17c3768524",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 755,
+      "height": 207,
+      "rawWidth": 755,
+      "rawHeight": 207,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

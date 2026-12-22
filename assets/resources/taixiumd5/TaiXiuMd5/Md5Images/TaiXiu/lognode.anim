@@ -1,0 +1,33 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "lognode",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.125,
+  "sample": 40,
+  "speed": 0.3,
+  "wrapMode": 22,
+  "curveData": {
+    "props": {
+      "position": [
+        {
+          "frame": 0,
+          "value": [
+            0,
+            6,
+            0
+          ]
+        },
+        {
+          "frame": 0.125,
+          "value": [
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "events": []
+}

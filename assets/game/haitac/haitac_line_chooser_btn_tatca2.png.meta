@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.4",
+  "uuid": "84099187-1f78-42d0-ac3b-f25bb5b116da",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 217,
+  "height": 68,
+  "platformSettings": {},
+  "subMetas": {
+    "haitac_line_chooser_btn_tatca2": {
+      "ver": "1.0.4",
+      "uuid": "13a48921-82f8-4e34-9b1d-cdbb9359d993",
+      "rawTextureUuid": "84099187-1f78-42d0-ac3b-f25bb5b116da",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 217,
+      "height": 68,
+      "rawWidth": 217,
+      "rawHeight": 68,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}
