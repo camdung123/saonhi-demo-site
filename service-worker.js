@@ -14,6 +14,7 @@ self.addEventListener("push", function (event) {
   event.waitUntil(
     self.registration.showNotification(data.title, {
       body: data.body,
+      image: "/saonhi-demo-site/assets/notifications/icon.png",
       icon: "/saonhi-demo-site/assets/notifications/icon.png",
 badge: "/saonhi-demo-site/assets/notifications/icon.png",
       data: {
